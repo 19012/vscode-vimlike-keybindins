@@ -87,7 +87,7 @@
         "command": "workbench.action.previousEditorInGroup",
         "when": "(vim.mode == 'Normal' || vim.mode == 'Visual') && (editorTextFocus || !inputFocus)",
     },
-       {
+    {
         "key": "shift-l",
         "command": "workbench.action.nextEditorInGroup",
         "when": "(vim.mode == 'Normal' || vim.mode == 'Visual') && (editorTextFocus || !inputFocus)",
@@ -113,8 +113,23 @@
         "when" : "vim.mode != 'Insert' && editorFocus",
     },
     {
+        "key": "shift-j",
+        "command": "editor.action.moveLinesDownAction",
+        "when" : "vim.mode != 'Insert' && editorFocus",
+    },
+    {
         "key": "shift-k",
         "command": "editor.action.moveLinesUpAction",
+        "when" : "vim.mode != 'Insert' && editorFocus",
+    },
+    {
+        "key": "shift-.",
+        "command": "editor.action.outdentLines",
+        "when" : "vim.mode != 'Insert' && editorFocus",
+    },
+    {
+        "key": "shift-,",
+        "command": "editor.action.indentLines",
         "when" : "vim.mode != 'Insert' && editorFocus",
     },
     //TODO: go inside hover buff 
@@ -123,8 +138,6 @@
         "command": "editor.action.showHover",
         "when": "vim.mode == 'Normal' && editorFocus",
     },
-
-    //TODO: walkthrow ca menu with tab
     {
         "key": "space c a",
         "command": "editor.action.codeAction",
@@ -151,12 +164,17 @@
         "when": "vim.mode == 'Normal' && editorFocus",
     },
     {
+        "key": "g d",
+        "command": "editor.action.revealDefinition",
+        "when": "vim.mode == 'Normal' && editorFocus",
+    },
+    {
         "key": "g r",
         "command": "editor.action.goToReferences",
         "when": "vim.mode == 'Normal' && editorFocus",
     },
     {
-        "key": "space g i",
+        "key": "g i",
         "command": "editor.action.goToImplementation",
         "when": "vim.mode == 'Normal' && editorTextFocus"
     },
